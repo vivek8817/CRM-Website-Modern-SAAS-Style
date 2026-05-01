@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+
+
+html, body {
+  scroll-behavior: smooth;
+  overscroll-behavior: none;
+}
+
+
+
+
+@theme {
+  /* --- COLORS --- */
+  --color-background: #E9ECEA;
+  --color-surface: #FFFFFF;
+  --color-cta-primary: #C5F82A;
+  --color-cta-white: #FFFFFF;
+  --color-cta-black: #000000;
+  --color-text-dark: #091315;
+  --color-text-grey: #787E7E;
+  --color-text-white: #FFFFFF;
+
+  /* --- TYPOGRAPHY --- */
+  --font-sans: "Inter", sans-serif;
+
+  /* Font Sizes (Replaces fontSize object) */
+  --text-sm: 0.875rem;
+  /* 14px */
+  --text-base: 1rem;
+  /* 16px */
+  --text-h4: 1.25rem;
+  /* 20px */
+  --text-h3: 1.5rem;
+  /* 24px */
+  --text-h2: 2.25rem;
+  /* 36px */
+  --text-h1: 3rem;
+  /* 48px */
+  --text-hero: 4rem;
+  /* 64px */
+
+  /* --- SPACING (8-Point Grid / 1-to-1 Mapping) --- */
+  /* This single line replaces your entire 20-line spacing object! */
+  --spacing: 0.0625rem;
+
+  /* --- LAYOUT & SIZING --- */
+  /* Maps to w-container, max-w-container, etc. */
+  --spacing-container: 1250px;
+
+  /* Border Radius */
+  --radius-card: 1.5rem;
+  --radius-layout: 2rem;
+}
